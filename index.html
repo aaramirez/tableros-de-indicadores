@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="es">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KX76XF8R');</script>
+<!-- End Google Tag Manager -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tableros de indicadores: ritmo, tendencia y proyección</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Cómo se construye un tablero de indicadores que se entiende de un vistazo: los tipos de tablero (estratégico, táctico, operativo y analítico), cómo se ve un indicador contra su meta y contra su historia, el ritmo (avance contra la meta prorrateada, run rate y ritmo necesario), la tendencia (medias móviles, descomposición, gráficos de control), la proyección con intervalos y escenarios, el diseño visual (Few, Tufte), el camino del dato al tablero, las herramientas del mercado, un tablero propio en HTML y JavaScript y el apoyo de la IA.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KX76XF8R"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<div class="wrap" data-page="index">
+<header class="topbar"><a class="brand" href="index.html">Tableros de <b>indicadores</b>: ritmo, tendencia y proyección</a><span class="eyebrow">Curso visual e interactivo · Empresas</span><a class="al-sitio" href="https://aaramirez.github.io/">← Todos los cursos</a></header>
+<div class="layout">
+<nav class="toc" id="toc" aria-label="Ruta de aprendizaje"></nav>
+<main>
+
+<header class="hero">
+  <span class="eyebrow">Curso visual e interactivo · Empresas</span>
+  <h1>Un buen tablero no muestra números: dice cómo vas, hacia dónde y si hay que actuar</h1>
+  <p class="lede">Un número suelto no dice nada: 8,4 millones de ventas puede ser un excelente mes o un desastre, según la meta, el calendario y la historia. Un tablero bien hecho responde tres preguntas en cinco segundos: cómo voy (el indicador), a qué ritmo (si llego a la meta al cierre) y hacia dónde voy (la tendencia y la proyección, con su margen de error). Este curso enseña a ver cada una con gráficos que se mueven, a distinguir una señal real del ruido, a proyectar sin engañar, a diseñar sin adornos y a armar el tablero con herramientas del mercado o con uno propio en el navegador.</p>
+</header>
+
+<section>
+  <h2>Cómo usar este curso</h2>
+  <div class="prose">
+    <p><b>Estado.</b> El curso está en preparación. La <a href="temario.html">tabla de contenido</a> ya tiene los 16 capítulos con sus secciones y sus laboratorios, y está en revisión.</p>
+    <p><b>Para quién es.</b> Gente de ventas, finanzas, operaciones, atención y sistemas que mira o hace tableros, analistas de datos y de BI, y gerentes que tienen que decidir con ellos. No hace falta saber estadística: cada técnica parte de una analogía y de un gráfico que mueves con un deslizador. Qué indicadores escoger y cómo se definen está en «Definir indicadores»; cómo se conectan con el EBITDA, en «Árboles de valor»; el fondo matemático de la tendencia, la estacionalidad y los modelos de pronóstico, en «Series de tiempo»; la parte técnica de las prácticas usa Python básico («Programación en Python»).</p>
+    <p><b>Cómo está hecho.</b> Alimentos Ejemplo, un fabricante ficticio de alimentos envasados que vende 100 millones de dólares al año, con 20 áreas y un EBITDA de 20 millones, recorre el curso: Tomás Quintero, su analista de inteligencia de negocios (BI), arma el tablero comercial y el de operaciones con datos sintéticos, y los directivos Valeria Saavedra (finanzas) y Sebastián Prieto (compras) le piden cada vez más: la meta del mes, el ritmo, la proyección del año. Los laboratorios son tableros vivos que corren en la página: mueves la fecha de corte y ves el ritmo necesario, ajustas una media móvil, cambias el nivel de ruido y ves si el gráfico de control salta, abres o cierras el intervalo de una proyección o cambias un gráfico engañoso por uno honesto. Las prácticas usan Python con pandas y matplotlib, o herramientas en el navegador sin registro. Power BI, Tableau, Looker Studio, Metabase, Apache Superset y Grafana aparecen solo como ejemplos públicos del mercado.</p>
+  </div>
+</section>
+<p class="descargas para-ia">Para leerlo con un asistente de IA: <a href="curso-completo.md" download>el curso completo en Markdown (.md)</a><a href="llms.txt">llms.txt</a></p>
+
+<details class="stage" id="temario" open><summary><h2><span class="pn">Empieza aquí</span> Tabla de contenido</h2></summary>
+  <div class="mods">
+    <a class="mod" href="temario.html"><span class="n">≡</span><b>Tabla de contenido</b><p>Cada capítulo con sus secciones y sus laboratorios.</p></a>
+  </div>
+</details>
+
+<details class="stage" id="parte-1" open><summary><h2><span class="pn">Parte 1</span> Ver un indicador</h2><span class="cuenta" data-etapa-cuenta="1"></span></summary>
+  <div class="mods">
+    <div class="mod soon" data-id="para-que-sirve-un-tablero"><span class="n">01</span><b>Para qué sirve un tablero y a quién le habla</b><p>El tablero del auto como modelo: los cuatro tipos de tablero, quién los mira, cada cuánto y qué decisión sostienen.</p></div>
+    <div class="mod soon" data-id="ver-un-indicador"><span class="n">02</span><b>Ver un indicador: valor, meta, periodo anterior y año pasado</b><p>Los cuatro puntos de comparación que dan sentido a una cifra y los gráficos pequeños con que se muestran: tarjeta de KPI, sparkline, bullet chart y semáforo.</p></div>
+  </div>
+</details>
+
+<details class="stage" id="parte-2" open><summary><h2><span class="pn">Parte 2</span> El ritmo</h2><span class="cuenta" data-etapa-cuenta="2"></span></summary>
+  <div class="mods">
+    <div class="mod soon" data-id="avance-y-run-rate"><span class="n">03</span><b>Avance contra la meta prorrateada, run rate y ritmo necesario</b><p>Cómo se lee el avance acumulado de un mes o de un año contra la meta repartida en el tiempo, qué ritmo llevo y qué ritmo necesito para cumplir.</p></div>
+    <div class="mod soon" data-id="calendario-y-cierre"><span class="n">04</span><b>Días hábiles, estacionalidad y pronóstico de cierre</b><p>Por qué repartir la meta en partes iguales por día miente, cómo usar el calendario y la estacionalidad, y cómo pronosticar el cierre del mes y del año.</p></div>
+  </div>
+</details>
+
+<details class="stage" id="parte-3" open><summary><h2><span class="pn">Parte 3</span> Tendencia y proyección</h2><span class="cuenta" data-etapa-cuenta="3"></span></summary>
+  <div class="mods">
+    <div class="mod soon" data-id="medias-moviles-y-descomposicion"><span class="n">05</span><b>Medias móviles y descomposición: tendencia, estacionalidad y ruido</b><p>Cómo suavizar una serie para ver la tendencia y cómo separar una serie en sus tres capas, sin entrar todavía en la matemática de fondo.</p></div>
+    <div class="mod soon" data-id="senal-o-ruido"><span class="n">06</span><b>Señal o ruido: gráficos de control</b><p>Cómo saber si el último dato es una variación normal o algo que cambió de verdad, con el gráfico de control de Shewhart.</p></div>
+    <div class="mod soon" data-id="nivel-y-pendiente"><span class="n">07</span><b>Cambio de nivel frente a cambio de pendiente</b><p>Dos formas de cambiar de una serie, un escalón o un giro de la inclinación, por qué se confunden y cómo se detectan.</p></div>
+    <div class="mod soon" data-id="proyeccion-lineal-y-holt-winters"><span class="n">08</span><b>Proyectar: la recta, el suavizado exponencial y Holt-Winters</b><p>Los métodos de proyección más usados en un tablero, qué supone cada uno y cuándo se rompe.</p></div>
+    <div class="mod soon" data-id="intervalos-y-escenarios"><span class="n">09</span><b>Intervalos de predicción y escenarios: por qué una proyección sin intervalo engaña</b><p>Cómo mostrar la incertidumbre de una proyección con bandas y con escenarios, y cómo se comunica sin asustar ni dar falsa seguridad.</p></div>
+  </div>
+</details>
+
+<details class="stage" id="parte-4" open><summary><h2><span class="pn">Parte 4</span> Diseño de un tablero</h2><span class="cuenta" data-etapa-cuenta="4"></span></summary>
+  <div class="mods">
+    <div class="mod soon" data-id="principios-de-diseno"><span class="n">10</span><b>Principios de diseño: Few, Tufte y la relación datos-tinta</b><p>Los autores que fundaron la visualización de datos para negocios y las ideas que sirven de regla: menos adorno, más información, jerarquía clara.</p></div>
+    <div class="mod soon" data-id="elegir-grafico-y-color"><span class="n">11</span><b>Elegir el gráfico, usar el color con propósito y cuidar la accesibilidad</b><p>Qué gráfico corresponde a cada pregunta, cómo se usa el color para guiar y no para decorar, y cómo lograr que lo entienda también quien no distingue los colores.</p></div>
+    <div class="mod soon" data-id="lo-que-no-se-debe-hacer"><span class="n">12</span><b>Lo que no se debe hacer: velocímetros, tortas 3D y ejes truncados</b><p>Las trampas de diseño más comunes, por qué engañan sin que nadie lo quiera y cómo se corrigen.</p></div>
+  </div>
+</details>
+
+<details class="stage" id="parte-5" open><summary><h2><span class="pn">Parte 5</span> Del dato al tablero</h2><span class="cuenta" data-etapa-cuenta="5"></span></summary>
+  <div class="mods">
+    <div class="mod soon" data-id="del-dato-al-tablero"><span class="n">13</span><b>Del dato al tablero: modelo de datos, actualización y definiciones</b><p>Qué hay detrás de un tablero: las tablas que lo alimentan, cada cuánto se actualiza y la capa de definiciones que evita que dos tableros calculen distinto el mismo indicador.</p></div>
+    <div class="mod soon" data-id="herramientas-del-mercado"><span class="n">14</span><b>Herramientas del mercado: Power BI, Tableau, Looker Studio, Metabase, Superset y Grafana</b><p>Las familias de herramientas para hacer tableros, en qué se parecen, en qué se diferencian y cómo elegir según el caso.</p></div>
+    <div class="mod soon" data-id="tablero-propio-en-html"><span class="n">15</span><b>Un tablero propio en HTML y JavaScript</b><p>Cómo se arma, paso a paso, un tablero que corre en el navegador sin servidor: tarjetas, un gráfico de ritmo, una proyección y filtros.</p></div>
+    <div class="mod soon" data-id="ia-practica-guia"><span class="n">16</span><b>La IA para generar y explicar tableros, y la práctica guía de Alimentos Ejemplo</b><p>Cómo se pide a un asistente de IA un tablero y su explicación, qué hay que verificar, y el recorrido completo de Tomás Quintero con el tablero comercial y de operaciones.</p></div>
+  </div>
+</details>
+
+
+
+<nav class="pager" id="pager" aria-label="Capítulo anterior y siguiente"></nav>
+</main>
+</div>
+<footer><span>Generado, editado y curado por <a href="https://www.linkedin.com/in/alexander-ramirez-morales/" target="_blank" rel="noopener">Alexander A. Ramírez M.</a></span><span>El contenido se comparte bajo la licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank" rel="noopener">CC BY-SA 4.0, Atribución/Reconocimiento-CompartirIgual 4.0 Internacional</a>.</span><span>© 2002–<span data-anio>2026</span> Alexander A. Ramírez M. · <a href="https://www.linkedin.com/in/alexander-ramirez-morales/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/aaramirez" target="_blank" rel="noopener">GitHub</a></span><script>document.querySelectorAll('[data-anio]').forEach(function (e) { e.textContent = new Date().getFullYear(); });</script></footer>
+</div>
+<script src="assets/lab.js"></script>
+</body>
+</html>

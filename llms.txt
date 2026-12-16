@@ -1,0 +1,11 @@
+# Tableros de indicadores: ritmo, tendencia y proyección
+
+> Cómo se construye un tablero de indicadores que se entiende de un vistazo: los tipos de tablero (estratégico, táctico, operativo y analítico), cómo se ve un indicador contra su meta y contra su historia, el ritmo (avance contra la meta prorrateada, run rate y ritmo necesario), la tendencia (medias móviles, descomposición, gráficos de control), la proyección con intervalos y escenarios, el diseño visual (Few, Tufte), el camino del dato al tablero, las herramientas del mercado, un tablero propio en HTML y JavaScript y el apoyo de la IA.
+
+Curso visual e interactivo de Alexander A. Ramírez M., con licencia CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es). Sitio: https://aaramirez.github.io/tableros-de-indicadores/
+
+Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso entero en un solo archivo: https://aaramirez.github.io/tableros-de-indicadores/curso-completo.md
+
+## Tabla de contenido
+
+- [Tabla de contenido](https://aaramirez.github.io/tableros-de-indicadores/temario.md)
