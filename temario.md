@@ -8,7 +8,7 @@ licencia: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es)
 
 # Tabla de contenido
 
-*Los 16 capítulos con sus secciones, sus laboratorios y sus prácticas. Está en revisión: todavía puede cambiar.*
+*Los 16 capítulos con sus secciones, sus laboratorios y sus prácticas.*
 
 > Versión en Markdown de la página, para leerla con un asistente de IA. Los laboratorios y diagramas interactivos están en https://aaramirez.github.io/tableros-de-indicadores/temario.html.
 
@@ -341,12 +341,12 @@ Qué hay detrás de un tablero: las tablas que lo alimentan, cada cuánto se act
 
 **La idea clave:** Un tablero es tan confiable como lo que tiene detrás: una definición por indicador y una fecha de corte a la vista.
 
-### 14. Herramientas del mercado: Power BI, Tableau, Looker Studio, Metabase, Superset y Grafana
+### 14. Herramientas del mercado: Power BI, Tableau, Data Studio, Metabase, Superset y Grafana
 
 Las familias de herramientas para hacer tableros, en qué se parecen, en qué se diferencian y cómo elegir según el caso.
 
 - La hoja de cálculo: el primer tablero de casi todas las empresas y su límite
-- BI de autoservicio: Power BI, Tableau y Looker Studio como ejemplos del mercado
+- BI de autoservicio: Power BI, Tableau y Data Studio (antes Looker Studio) como ejemplos del mercado
 - BI de código abierto: Metabase y Apache Superset como ejemplos
 - Tableros de operación y métricas en tiempo casi real: Grafana y las bases de series de tiempo
 - Qué trae cada una para ritmo, tendencia y proyección: cálculos rápidos, pronóstico integrado y lo que hay que programar

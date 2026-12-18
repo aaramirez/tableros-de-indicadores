@@ -9,3 +9,34 @@ Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso e
 ## Tabla de contenido
 
 - [Tabla de contenido](https://aaramirez.github.io/tableros-de-indicadores/temario.md)
+
+## Parte 1 · Ver un indicador
+
+- [01. Para qué sirve](https://aaramirez.github.io/tableros-de-indicadores/01-para-que-sirve-un-tablero.md)
+- [02. Ver un indicador](https://aaramirez.github.io/tableros-de-indicadores/02-ver-un-indicador.md)
+
+## Parte 2 · El ritmo
+
+- [03. Avance y run rate](https://aaramirez.github.io/tableros-de-indicadores/03-avance-y-run-rate.md)
+- [04. Calendario y cierre](https://aaramirez.github.io/tableros-de-indicadores/04-calendario-y-cierre.md)
+
+## Parte 3 · Tendencia y proyección
+
+- [05. Medias móviles](https://aaramirez.github.io/tableros-de-indicadores/05-medias-moviles-y-descomposicion.md)
+- [06. Señal o ruido](https://aaramirez.github.io/tableros-de-indicadores/06-senal-o-ruido.md)
+- [07. Nivel y pendiente](https://aaramirez.github.io/tableros-de-indicadores/07-nivel-y-pendiente.md)
+- [08. Proyección](https://aaramirez.github.io/tableros-de-indicadores/08-proyeccion-lineal-y-holt-winters.md)
+- [09. Intervalos y escenarios](https://aaramirez.github.io/tableros-de-indicadores/09-intervalos-y-escenarios.md)
+
+## Parte 4 · Diseño de un tablero
+
+- [10. Principios de diseño](https://aaramirez.github.io/tableros-de-indicadores/10-principios-de-diseno.md)
+- [11. Gráfico y color](https://aaramirez.github.io/tableros-de-indicadores/11-elegir-grafico-y-color.md)
+- [12. Lo que no se debe hacer](https://aaramirez.github.io/tableros-de-indicadores/12-lo-que-no-se-debe-hacer.md)
+
+## Parte 5 · Del dato al tablero
+
+- [13. Del dato al tablero](https://aaramirez.github.io/tableros-de-indicadores/13-del-dato-al-tablero.md)
+- [14. Herramientas del mercado](https://aaramirez.github.io/tableros-de-indicadores/14-herramientas-del-mercado.md)
+- [15. Un tablero propio](https://aaramirez.github.io/tableros-de-indicadores/15-tablero-propio-en-html.md)
+- [16. IA y práctica guía](https://aaramirez.github.io/tableros-de-indicadores/16-ia-practica-guia.md)
